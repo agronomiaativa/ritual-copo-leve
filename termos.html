@@ -1,0 +1,13 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Termos · Ritual do Copo Leve</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23B4430F'/%3E%3Cpath d='M9 7h14l-2 18H11z' fill='%23FFF3E6'/%3E%3C/svg%3E"><link rel="stylesheet" href="estilo.css"></head><body><div class="doc">
+<p><a href="./">‹ Voltar</a></p><h1>Termos de uso</h1><p id="quem"></p>
+<h2>O que é</h2><p>O Ritual do Copo Leve é um material digital educativo sobre alimentação e rotina, para maiores de 18 anos. O teste é gratuito e não faz diagnóstico.</p>
+<h2>Saúde</h2><p>O material não é medicamento e não substitui consulta, exame ou tratamento. Gestantes, lactantes, pessoas com diabetes, doenças do intestino ou dos rins, dificuldade para engolir, cirurgia bariátrica ou histórico de transtorno alimentar precisam de orientação profissional. Quem usa remédio contínuo deve mostrar a receita ao médico ou farmacêutico antes. Confira alergias antes de preparar qualquer receita.</p>
+<h2>Resultados</h2><p>Resultados variam e não há garantia de perda de peso. As datas mostradas no teste são contas de referência.</p>
+<h2>Compra, acesso e reembolso</h2><p>O pagamento é processado pela Kiwify e o acesso é enviado ao e-mail da compra. Você tem <span id="g"></span> dias, a partir da compra, para pedir o reembolso integral. Esse prazo já inclui os 7 dias de arrependimento do Código de Defesa do Consumidor.</p>
+<h2>Uso do material</h2><p>O acesso é pessoal. Não é permitido revender ou distribuir o conteúdo.</p><p id="canal"></p>
+</div><script src="config.js"></script><script>
+const d=[CONFIG.razaoSocial,CONFIG.cnpj&&'CNPJ '+CONFIG.cnpj,CONFIG.endereco].filter(Boolean).join(', ');
+document.getElementById('quem').textContent=d?'Responsável: '+d+'.':'';
+document.getElementById('g').textContent=CONFIG.garantiaDias;
+document.getElementById('canal').textContent=CONFIG.emailSuporte?'Suporte: '+CONFIG.emailSuporte+'.':'';
+</script></body></html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ritual do Copo Leve · Teste gratuito</title>
+<meta name="description" content="Um copo de 2 minutos antes da refeição. Faça o teste e descubra qual das 3 versões combina com a sua fome.">
+<meta property="og:title" content="Qual copo combina com a sua fome?">
+<meta property="og:description" content="Teste gratuito de 2 minutos para mulheres que querem beliscar menos e sentir a barriga mais leve.">
+<meta property="og:image" content="assets/hero.jpg">
+<meta name="theme-color" content="#FFF8F1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23B4430F'/%3E%3Cpath d='M9 7h14l-2 18H11z' fill='%23FFF3E6'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top" id="top">
+    <div class="top-row">
+      <button class="back" id="back" aria-label="Voltar">‹</button>
+      <span class="logo">Ritual do <b>Copo Leve</b></span>
+    </div>
+    <div class="bar" role="progressbar" aria-label="Progresso do teste" aria-valuemin="0" aria-valuemax="100"><i id="bar"></i></div>
+  </header>
+  <main id="app"></main>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px;text-align:center">Ative o JavaScript do navegador para fazer o teste.</p></noscript>
+<script src="config.js"></script>
+<script src="quiz.js"></script>
+</body>
+</html>
